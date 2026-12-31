@@ -50,22 +50,30 @@ This script is not running a "production grade" code. With that said, code could
 I would love to hear how you use it, what do you like and what features would you like to see added next.
 
 
-## Support the project
+<br/>
 
-[![Buy me a Coffee](https://img.buymeacoffee.com/button-api/?text=Buy%20me%20a%20coffee&emoji=&slug=sasakaranovic&button_colour=FFDD00&font_colour=000000&font_family=Inter&outline_colour=000000&coffee_colour=ffffff "Buy me a coffee")][8]
+## Join the community
 
-## Find out more cool projects 
+[![Sasa Karanovic Forum](https://raw.githubusercontent.com/SasaKaranovic/common/master/assets/footer_forum.png) Join us on Forum](https://sklnk.com/forum)
 
-Find more cool projects on my [website][1].
+[![Sasa Karanovic Discord Server](https://raw.githubusercontent.com/SasaKaranovic/common/master/assets/footer_discord.png) Join us on Discord](https://sklnk.com/discord)
 
-Also feel free to follow me on social media:
-[SasaKaranovic.com][2] - [YouTube][3] - [Facebook][4] - [Twitter][5] - [LinkedIn][6]
+<br/>
 
-  [1]: http://sasakaranovic.com/projects/digikey-fetch-tool/
-  [2]: http://sasakaranovic.com/
-  [3]: http://sasakaranovic.com/youtube
-  [4]: http://sasakaranovic.com/facebook
-  [5]: http://sasakaranovic.com/twitter
-  [6]: http://sasakaranovic.com/linkedin
-  [7]: https://pip.pypa.io/en/stable/installing/
-  [8]: https://www.buymeacoffee.com/sasakaranovic
+## Where you can find more
+
+[![Sasa Karanovic Website](https://raw.githubusercontent.com/SasaKaranovic/common/master/assets/footer_homepage.png) Home Page](https://sasakaranovic.com)
+
+[![Web Shop](https://raw.githubusercontent.com/SasaKaranovic/common/master/assets/footer_shop.png) Web Shop](https://shop.sasakaranovic.com)
+
+[![Project Documentation](https://raw.githubusercontent.com/SasaKaranovic/common/master/assets/footer_docs.png) Documentation](https://docs.sasakaranovic.com)
+
+[![Sasa Karanovic on YouTube](https://raw.githubusercontent.com/SasaKaranovic/common/master/assets/footer_youtube.png) YouTube](https://youtube.com/@SasaKaranovic)
+
+[![Sasa Karanovic on GitHub](https://raw.githubusercontent.com/SasaKaranovic/common/master/assets/footer_github.png) GitHub](https://sklnk.com/github)
+
+[![Sasa Karanovic on Instagram](https://raw.githubusercontent.com/SasaKaranovic/common/master/assets/footer_instagram.png) Instagram](https://sklnk.com/instagram)
+
+[![Sasa Karanovic on X](https://raw.githubusercontent.com/SasaKaranovic/common/master/assets/footer_twitter.png) X](https://sklnk.com/twitter)
+
+[![Support through GitHub Sponsorship](https://raw.githubusercontent.com/SasaKaranovic/common/master/assets/footer_github.png) Support @ GitHub](https://sklnk.com/sponsor-github)
